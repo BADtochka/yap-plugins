@@ -1,0 +1,19 @@
+{
+  "id": "app.yap.sync",
+  "name": "YAP Sync",
+  "description": "Синхронизация медиатеки и сервер для других устройств",
+  "author": "YAP",
+  "version": "1.0.0",
+  "apiVersion": "^1.0.0",
+  "entry": "index.js",
+  "permissions": [
+    "settings.register",
+    "tools.sync",
+    "sync.manage",
+    "background",
+    "library.read",
+    "playlists.write",
+    "tracks.write",
+    "providers.sync"
+  ]
+}

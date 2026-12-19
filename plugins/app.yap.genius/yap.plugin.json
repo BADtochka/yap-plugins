@@ -1,0 +1,16 @@
+{
+  "id": "app.yap.genius",
+  "name": "Genius",
+  "description": "Тексты песен и сведения об исполнителях",
+  "author": "YAP",
+  "version": "1.0.0",
+  "apiVersion": "^1.0.0",
+  "entry": "index.js",
+  "permissions": [
+    "settings.register",
+    "tools.genius",
+    "background",
+    "providers.lyrics",
+    "providers.metadata"
+  ]
+}

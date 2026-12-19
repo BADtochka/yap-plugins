@@ -1,0 +1,4 @@
+index.json
+index.json.sig
+*.key
+.DS_Store

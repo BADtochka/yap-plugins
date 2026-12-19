@@ -1,0 +1,15 @@
+{
+  "id": "app.yap.lyrica",
+  "name": "Lyrica",
+  "description": "Синхронизированные тексты песен",
+  "author": "YAP",
+  "version": "1.0.0",
+  "apiVersion": "^1.0.0",
+  "entry": "index.js",
+  "permissions": [
+    "settings.register",
+    "tools.lyrica",
+    "background",
+    "providers.lyrics"
+  ]
+}
